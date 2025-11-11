@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Conversor PDF</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='cores.css') }}">
+</head>
+<body>
+    <div class="converter-container">
+        <h1>Conversor de PDF</h1>
+        <p>Selecione seu arquivo PDF e escolha a ação desejada.</p>
+        
+        <form method="POST" enctype="multipart/form-data">
+            <div id="drop-zone">
+                <input type="file" id="file-input" name="file" accept=".pdf" required>
+            </div>
+            
+            <div id="action-buttons">
+                <button type="submit" formaction="{{ url_for('converter_pdf_csv') }}" id="browse-btn">
+                    Baixar como Excel
+                </button>
+                <button type="submit" formaction="{{ url_for('converter_pdf_sheets') }}" id="browse-btn-sheets">
+                    Salvar no Google Sheets
+                </button>
+            </div>
+        </form>
+        
+        <div id="status-messages"></div>
+    </div>
+</body>
+</html>

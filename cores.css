@@ -1,0 +1,75 @@
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(120deg, #5e0c60, #a02060, #d53a5c);
+    color: #ffffff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+}
+
+.converter-container {
+    text-align: center;
+    width: 90%;
+    max-width: 600px;
+}
+
+h1 {
+    font-size: 2.5rem;
+    margin-bottom: 0.5rem;
+}
+
+p {
+    font-size: 1.1rem;
+    opacity: 0.9;
+}
+
+#drop-zone {
+    background: rgba(0, 0, 0, 0.3);
+    border: 2px dashed #ffffff80;
+    border-radius: 15px;
+    padding: 40px;
+    margin-top: 30px;
+    cursor: pointer;
+}
+
+#file-input {
+    font-size: 1rem;
+    color: white;
+}
+
+#action-buttons {
+    margin-top: 20px;
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+}
+
+#browse-btn, #browse-btn-sheets {
+    background-color: #e91e63;
+    color: white;
+    border: none;
+    padding: 12px 24px;
+    border-radius: 8px;
+    font-size: 1rem;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background 0.3s ease;
+}
+
+#browse-btn:hover, #browse-btn-sheets:hover {
+    background-color: #c2185b;
+}
+
+#browse-btn-sheets {
+    background-color: #1a73e8;
+}
+#browse-btn-sheets:hover {
+    background-color: #1558b0;
+}
+
+#status-messages {
+    margin-top: 20px;
+    font-size: 1rem;
+}
